@@ -1,0 +1,9 @@
+numpy
+scipy
+
+# Opcional: --identidade
+torch
+transformers
+
+# Opcional: --transcrever
+faster-whisper

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+
+# relatorios avulsos gerados na raiz
+/relatorio_voz.html
+/relatorio_voz.json
